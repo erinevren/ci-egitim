@@ -1,0 +1,19 @@
+name: Gizli demo
+
+on: workflow_dispatch
+
+permissions: {}
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          ANAHTAR: ${{ secrets.DEMO_ANAHTAR }}
+        run: |
+          if [ -z "$ANAHTAR" ]; then
+            echo "Anahtar bulunamadı"
+            exit 1
+          fi
+          echo "Anahtar: $ANAHTAR"
+          echo "Uzunluk: ${#ANAHTAR}"
