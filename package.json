@@ -1,8 +1,15 @@
 {
-    "name":"ci-egitim",
-    "version":"1.0.0",
-    "type":"module",
+    "name": "ci-egitim",
+    "version": "1.0.0",
+    "type": "module",
     "scripts": {
-        "test":"node --test"
+        "test": "node --test",
+        "lint": "eslint .",
+        "build": "vite build --base=./"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.17.0",
+        "vite": "^8.4.6"
     }
 }
