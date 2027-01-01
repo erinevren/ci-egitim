@@ -2,4 +2,4 @@ import { toplam, indirimli } from "./sepet.js";
 
 const tutar = toplam([{ fiyat: 100, adet: 2 }]);
 document.querySelector("#sonuc").textContent =
-  `Ödenecek: ${indirimli(tutr, 10)} TL`;
+  `Ödenecek: ${indirimli(tutar, 10)} TL`;
